@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-hyperliquid-consensus",
   "version": "3.0.5",
-  "description": "Hyperliquid whale-consensus strategy using participant coverage, directional notional, and position-change context for TradeJS.",
+  "description": "HyperliquidConsensus compares position changes across a selected group of Hyperliquid accounts.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {

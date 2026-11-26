@@ -1,6 +1,10 @@
 # @tradejs/strategy-hyperliquid-consensus
 
-TradeJS strategy plugin providing `HyperliquidConsensus`.
+HyperliquidConsensus compares position changes across a selected group of
+Hyperliquid accounts. It looks for a direction when enough of those accounts
+move together.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/hyperliquid-consensus).
 
 ## Strategy overview
 
